@@ -1,6 +1,6 @@
 ---
 name: sigmaos-data-exchange-maintenance
-description: Maintain SigmaOS-data-exchange (system): data exchange model.
+description: "Maintain SigmaOS-data-exchange (system): data exchange model."
 ---
 
 # SigmaOS-data-exchange Maintenance & Parity Skill
