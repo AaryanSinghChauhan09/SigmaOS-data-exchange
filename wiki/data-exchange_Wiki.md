@@ -4,7 +4,7 @@ data exchange model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-data-exchange`
 - **Maturity:** Implemented
 - **Language:** rust
 
